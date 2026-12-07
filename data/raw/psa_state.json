@@ -272,6 +272,12 @@
       "fetched": [],
       "note": "32nd straight day of HTTP 429 on first call; daily quota reports exhausted, appears consumed elsewhere; needs a human",
       "stopped": "HTTP 429"
+    },
+    {
+      "calls": 1,
+      "date": "2026-12-07",
+      "fetched": [],
+      "stopped": "HTTP 429"
     }
   ],
   "specs": {}
