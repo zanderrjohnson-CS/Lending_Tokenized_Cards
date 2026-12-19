@@ -344,6 +344,13 @@
       "date": "2026-12-18",
       "fetched": [],
       "stopped": "HTTP 429"
+    },
+    {
+      "calls": 1,
+      "date": "2026-12-19",
+      "fetched": [],
+      "note": "45th straight day of HTTP 429 on first call; needs a human to check the PSA token/quota",
+      "stopped": "HTTP 429"
     }
   ],
   "specs": {}
