@@ -692,3 +692,14 @@ snapshot_date,card_key,product_id,product_name,sub_type,low,mid,high,market,dire
 2026-12-27,charizard-ex-151-sir,517045,Charizard ex - 199/165,Holofoil,240.0,338.99,10000.0,305.19,252.5,2026-12-26
 2026-12-27,charizard-ex-obf-sir,509980,Charizard ex - 223/197,Holofoil,60.9,100.0,999.0,93.07,124.98,2026-12-26
 2026-12-27,pikachu-grey-felt-hat,518861,Pikachu with Grey Felt Hat,Normal,774.99,914.33,6967.1,845.97,,2026-12-26
+2026-12-28,base-charizard,42382,Charizard,Holofoil,475.0,600.0,3499.1,1047.87,,2026-12-27
+2026-12-28,base-charizard,657516,Charizard (Black Dot Error),Holofoil,699.98,799.95,998.0,,,2026-12-27
+2026-12-28,base-blastoise,42360,Blastoise,Holofoil,135.0,194.99,1574.88,253.87,,2026-12-27
+2026-12-28,base-venusaur,42355,Venusaur,Holofoil,99.7,138.17,1199.0,143.96,,2026-12-27
+2026-12-28,umbreon-vmax-alt,246723,Umbreon VMAX (Alternate Art Secret),Holofoil,1479.99,2134.0,6000.0,2051.14,1750.0,2026-12-27
+2026-12-28,gengar-vmax-alt,253266,Gengar VMAX (Alternate Art Secret),Holofoil,780.0,999.99,2749.99,980.9,818.35,2026-12-27
+2026-12-28,giratina-v-alt,284137,Giratina V (Alternate Full Art),Holofoil,689.99,925.9,10271.61,772.33,926.8,2026-12-27
+2026-12-28,lugia-v-alt,451834,Lugia V (Alternate Full Art),Holofoil,384.99,491.52,3738.26,425.77,465.74,2026-12-27
+2026-12-28,charizard-ex-151-sir,517045,Charizard ex - 199/165,Holofoil,240.0,338.14,10000.0,305.31,252.5,2026-12-27
+2026-12-28,charizard-ex-obf-sir,509980,Charizard ex - 223/197,Holofoil,60.99,100.0,999.0,93.34,123.99,2026-12-27
+2026-12-28,pikachu-grey-felt-hat,518861,Pikachu with Grey Felt Hat,Normal,774.99,930.57,6967.1,845.97,,2026-12-27
