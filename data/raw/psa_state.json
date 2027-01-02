@@ -429,6 +429,12 @@
       "date": "2027-01-01",
       "fetched": [],
       "stopped": "HTTP 429"
+    },
+    {
+      "calls": 1,
+      "date": "2027-01-02",
+      "fetched": [],
+      "stopped": "HTTP 429"
     }
   ],
   "specs": {}
